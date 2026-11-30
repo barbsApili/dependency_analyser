@@ -1,0 +1,4 @@
+[project]
+name = "weather-monitoring"
+version = "1.0.0"
+dependencies = []

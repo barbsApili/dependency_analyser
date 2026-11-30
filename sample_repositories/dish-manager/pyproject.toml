@@ -1,0 +1,7 @@
+[project]
+name = "dish-manager"
+version = "1.0.0"
+dependencies = [
+    "weather-monitoring",
+    "dish-simulators"
+]
