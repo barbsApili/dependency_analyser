@@ -5,7 +5,7 @@ from src.dependency_analyser.main import Directory
 
 def test_get_sub_dir_toml():
     # Arrange: create a sample directory and TOML file
-    tmp_path = Path("/Users/barbara/Documents/Work/Innovation/dependency_analyser/sample_repositories").resolve()
+    tmp_path = Path("../dependency_analyser/sample_repositories").resolve()
     repo_dir = tmp_path/"dish-simulators"
 
     # Act: mock input() to return the temporary directory
